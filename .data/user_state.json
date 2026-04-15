@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "user": "tkenzan",
+  "level": 1,
+  "total_issues_closed": 0,
+  "learning_velocity_ema": 0,
+  "ema_alpha": 0.3,
+  "kl_constant": 1.0,
+  "history": []
+}
